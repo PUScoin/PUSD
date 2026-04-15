@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="usdtGreen" x1="96" y1="96" x2="416" y2="416" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#37C98A"/>
+      <stop offset="1" stop-color="#26A17B"/>
+    </linearGradient>
+    <filter id="soft" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+
+  <!-- USDT-like green coin base -->
+  <g filter="url(#soft)">
+    <circle cx="256" cy="256" r="214" fill="url(#usdtGreen)"/>
+    <circle cx="256" cy="256" r="197" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="2"/>
+  </g>
+
+  <!-- USDT-inspired minimal H symbol -->
+  <g>
+    <rect x="186" y="146" width="38" height="220" rx="10" fill="#FFFFFF"/>
+    <rect x="288" y="146" width="38" height="220" rx="10" fill="#FFFFFF"/>
+    <rect x="212" y="244" width="114" height="22" rx="8" fill="#FFFFFF"/>
+
+    <!-- Larger centered ring -->
+    <ellipse cx="256" cy="256" rx="136" ry="34" fill="none" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="8"/>
+  </g>
+
+</svg>

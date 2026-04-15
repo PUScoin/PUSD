@@ -1,0 +1,28 @@
+{
+  "name": "husd-tron-token",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "tronbox compile",
+    "migrate:shasta": "tronbox migrate --network shasta",
+    "migrate:shasta:reset": "tronbox migrate --network shasta --reset",
+    "migrate:nile": "tronbox migrate --network nile",
+    "migrate:nile:reset": "tronbox migrate --network nile --reset",
+    "migrate:mainnet": "tronbox migrate --network mainnet",
+    "apply-config:shasta": "node scripts/apply-address-config.js --network shasta",
+    "apply-config:nile": "node scripts/apply-address-config.js --network nile",
+    "apply-config:mainnet": "node scripts/apply-address-config.js --network mainnet",
+    "check-deployer:mainnet": "node scripts/check-deployer.js",
+    "find-deploy:mainnet": "node scripts/find-deployed-address.js",
+    "export-logo": "node scripts/export-logo.js",
+    "deploy:website": "node scripts/deploy-website-ftp.js"
+  },
+  "dependencies": {
+    "basic-ftp": "^5.0.5",
+    "dotenv": "^16.6.1",
+    "tronbox": "^4.6.0"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.3"
+  }
+}
